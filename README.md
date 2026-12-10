@@ -4,7 +4,8 @@
 
 ## Проект и отчёт
 
-[Открыть проект Resume Checker](https://rezume-master-ru.lovable.app/)
+- [Версия до интеграции](https://career-story-checker.lovable.app)
+- [Текущая версия сервиса](https://rezume-master-ru.lovable.app/)
 
 [Скачать отчёт о тестировании (DOCX)](https://github.com/moscovartem-byte/resume-checker/raw/refs/heads/main/%D0%9E%D1%82%D1%87%D0%B5%D1%82.docx)
 
